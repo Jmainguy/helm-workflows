@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/Jmainguy/helm-workflows/compare/v1.4.1...v1.4.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh workflow dependencies ([608d440](https://github.com/Jmainguy/helm-workflows/commit/608d4404790fa4650eda47224686c8f4d7d436fa))
+
 ## [1.4.1](https://github.com/Jmainguy/helm-workflows/compare/v1.4.0...v1.4.1) (2026-12-07)
 
 
